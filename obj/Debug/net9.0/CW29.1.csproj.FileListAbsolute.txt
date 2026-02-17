@@ -1,0 +1,15 @@
+/Users/Yehor/Documents/Єгора/C#/CW29.1/CW29.1/bin/Debug/net9.0/CW29.1
+/Users/Yehor/Documents/Єгора/C#/CW29.1/CW29.1/bin/Debug/net9.0/CW29.1.deps.json
+/Users/Yehor/Documents/Єгора/C#/CW29.1/CW29.1/bin/Debug/net9.0/CW29.1.runtimeconfig.json
+/Users/Yehor/Documents/Єгора/C#/CW29.1/CW29.1/bin/Debug/net9.0/CW29.1.dll
+/Users/Yehor/Documents/Єгора/C#/CW29.1/CW29.1/bin/Debug/net9.0/CW29.1.pdb
+/Users/Yehor/Documents/Єгора/C#/CW29.1/CW29.1/obj/Debug/net9.0/CW29.1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/Yehor/Documents/Єгора/C#/CW29.1/CW29.1/obj/Debug/net9.0/CW29.1.AssemblyInfoInputs.cache
+/Users/Yehor/Documents/Єгора/C#/CW29.1/CW29.1/obj/Debug/net9.0/CW29.1.AssemblyInfo.cs
+/Users/Yehor/Documents/Єгора/C#/CW29.1/CW29.1/obj/Debug/net9.0/CW29.1.csproj.CoreCompileInputs.cache
+/Users/Yehor/Documents/Єгора/C#/CW29.1/CW29.1/obj/Debug/net9.0/CW29.1.sourcelink.json
+/Users/Yehor/Documents/Єгора/C#/CW29.1/CW29.1/obj/Debug/net9.0/CW29.1.dll
+/Users/Yehor/Documents/Єгора/C#/CW29.1/CW29.1/obj/Debug/net9.0/refint/CW29.1.dll
+/Users/Yehor/Documents/Єгора/C#/CW29.1/CW29.1/obj/Debug/net9.0/CW29.1.pdb
+/Users/Yehor/Documents/Єгора/C#/CW29.1/CW29.1/obj/Debug/net9.0/CW29.1.genruntimeconfig.cache
+/Users/Yehor/Documents/Єгора/C#/CW29.1/CW29.1/obj/Debug/net9.0/ref/CW29.1.dll

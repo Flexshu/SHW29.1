@@ -1,0 +1,8 @@
+{
+  "StatisticsEnabled": true,
+  "ModerationEnabled": false,
+  "ReportPath": "report.txt",
+  "ModerationReportPath": "moderation_report.txt",
+  "BannedWords": [],
+  "BannedProcesses": []
+}
